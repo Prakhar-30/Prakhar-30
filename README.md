@@ -25,6 +25,5 @@ I am a fullstack and web3 developer with 1.5 years of experience as smart contra
 ![](https://github-contributor-stats.vercel.app/api?username=Prakhar-30&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Prakhar-30&icon=10&color=9)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=Prakhar-30&label=Profile%20Views&color=3&icon=0&pretty=false)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
