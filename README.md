@@ -14,6 +14,7 @@ I am a fullstack and web3 developer with 1.5 years of experience as smart contra
 ![](https://github-readme-stats.shion.dev/api?username=Prakhar-30&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=Prakhar-30&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Prakhar-30&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Prakhar-30&theme=default&show_icons=true&hide_border=true&count_private=true)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Prakhar-30&theme=radical&no-frame=false&no-bg=true&margin-w=4)
